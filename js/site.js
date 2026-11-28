@@ -1,0 +1,3 @@
+(function(){var b=document.getElementById('menubtn'),p=document.getElementById('mpanel');if(!b||!p)return;
+b.addEventListener('click',function(){var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.innerHTML=o?'&#10005;':'&#9776;';b.setAttribute('aria-label',o?'Close menu':'Open menu');document.documentElement.style.overflow=o?'hidden':'';});
+window.addEventListener('resize',function(){if(window.innerWidth>900&&p.classList.contains('open')){p.classList.remove('open');b.setAttribute('aria-expanded','false');b.innerHTML='&#9776;';document.documentElement.style.overflow='';}});})();
